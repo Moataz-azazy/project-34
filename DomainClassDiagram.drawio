@@ -1,0 +1,414 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="wasiya" name="Domain Model Class Diagram">
+    <mxGraphModel dx="1839" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c_ActionRecord" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="ActionRecord" vertex="1">
+          <mxGeometry height="108" width="180" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ActionRecord_a" parent="c_ActionRecord" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="recordID {key}&lt;br&gt;action&lt;br&gt;dateTime&lt;br&gt;device" vertex="1">
+          <mxGeometry height="82" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_User" parent="1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="User" vertex="1">
+          <mxGeometry height="108" width="180" x="965" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c_User_a" parent="c_User" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="userID {key}&lt;br&gt;name&lt;br&gt;email&lt;br&gt;phone" vertex="1">
+          <mxGeometry height="82" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Notification" vertex="1">
+          <mxGeometry height="108" width="180" x="1370" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification_a" parent="c_Notification" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="notificationID {key}&lt;br&gt;type&lt;br&gt;channel&lt;br&gt;sentDate" vertex="1">
+          <mxGeometry height="82" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CaseOfficer" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="CaseOfficer" vertex="1">
+          <mxGeometry height="57" width="180" x="290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CaseOfficer_a" parent="c_CaseOfficer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="staffID" vertex="1">
+          <mxGeometry height="31" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Verifier" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Verifier" vertex="1">
+          <mxGeometry height="57" width="180" x="560" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Verifier_a" parent="c_Verifier" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="31" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_PlanOwner" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="PlanOwner" vertex="1">
+          <mxGeometry height="57" width="180" x="830" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="c_PlanOwner_a" parent="c_PlanOwner" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="nationalID" vertex="1">
+          <mxGeometry height="31" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CheckIn" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="CheckIn" vertex="1">
+          <mxGeometry height="91" width="180" x="1100" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CheckIn_a" parent="c_CheckIn" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="checkInID {key}&lt;br&gt;sentDate&lt;br&gt;answered" vertex="1">
+          <mxGeometry height="65" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Founder" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Founder" vertex="1">
+          <mxGeometry height="57" width="180" x="1640" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Founder_a" parent="c_Founder" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="staffID" vertex="1">
+          <mxGeometry height="31" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="iCMXpxPm5aEnwsYgVhIH-1" edge="1" parent="c_Founder" source="c_Founder" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.751;entryY=-0.26;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="c_Founder_a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Case" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Case" vertex="1">
+          <mxGeometry height="159" width="180" x="20" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Case_a" parent="c_Case" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="caseID {key}&lt;br&gt;triggerType&lt;br&gt;status&lt;br&gt;openedDate&lt;br&gt;waitingStart&lt;br&gt;waitingEnd&lt;br&gt;isFalseClaim" vertex="1">
+          <mxGeometry height="133" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_LegacyPlan" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="LegacyPlan" vertex="1">
+          <mxGeometry height="125" width="180" x="830" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="c_LegacyPlan_a" parent="c_LegacyPlan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="planID {key}&lt;br&gt;version&lt;br&gt;status&lt;br&gt;signingDate&lt;br&gt;notaryRegistrationNo" vertex="1">
+          <mxGeometry height="99" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Nomination" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Nomination" vertex="1">
+          <mxGeometry height="74" width="180" x="1100" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Nomination_a" parent="c_Nomination" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="relation&lt;br&gt;contactOrder" vertex="1">
+          <mxGeometry height="48" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Document" parent="1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Document" vertex="1">
+          <mxGeometry height="91" width="180" x="20" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Document_a" parent="c_Document" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="documentID {key}&lt;br&gt;fileName&lt;br&gt;uploadDate" vertex="1">
+          <mxGeometry height="65" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ExecutionStep" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="ExecutionStep" vertex="1">
+          <mxGeometry height="142" width="180" x="425" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ExecutionStep_a" parent="c_ExecutionStep" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="stepID {key}&lt;br&gt;status&lt;br&gt;invitedDate&lt;br&gt;startDate&lt;br&gt;completedDate&lt;br&gt;platformResponse" vertex="1">
+          <mxGeometry height="116" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Account" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Account" vertex="1">
+          <mxGeometry height="108" width="180" x="830" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Account_a" parent="c_Account" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="accountID {key}&lt;br&gt;accountType&lt;br&gt;action&lt;br&gt;encryptedLoginDetails" vertex="1">
+          <mxGeometry height="82" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_TrustedContact" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="TrustedContact" vertex="1">
+          <mxGeometry height="57" width="180" x="1370" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="c_TrustedContact_a" parent="c_TrustedContact" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="31" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_DeathCertificate" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="DeathCertificate" vertex="1">
+          <mxGeometry height="74" width="180" x="20" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="c_DeathCertificate_a" parent="c_DeathCertificate" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="certificateNo&lt;br&gt;registryResult" vertex="1">
+          <mxGeometry height="48" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CourtOrder" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="CourtOrder" vertex="1">
+          <mxGeometry height="74" width="180" x="290" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="c_CourtOrder_a" parent="c_CourtOrder" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="courtName&lt;br&gt;orderNo" vertex="1">
+          <mxGeometry height="48" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Platform" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Platform" vertex="1">
+          <mxGeometry height="91" width="180" x="560" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Platform_a" parent="c_Platform" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="platformID {key}&lt;br&gt;name&lt;br&gt;hasLegacyProgram" vertex="1">
+          <mxGeometry height="65" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Approval" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;fontFamily=Arial;fontColor=#000000;" value="Approval" vertex="1">
+          <mxGeometry height="74" width="180" x="1000" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Approval_a" parent="c_Approval" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontFamily=Arial;fontColor=#000000;" value="decision&lt;br&gt;approvalDate" vertex="1">
+          <mxGeometry height="48" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="g_CaseOfficer" edge="1" parent="1" source="c_CaseOfficer" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_User" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="195" />
+              <mxPoint x="1055" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g_Verifier" edge="1" parent="1" source="c_Verifier" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_User" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="195" />
+              <mxPoint x="1055" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g_PlanOwner" edge="1" parent="1" source="c_PlanOwner" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_User" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="195" />
+              <mxPoint x="1055" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g_TrustedContact" edge="1" parent="1" source="c_TrustedContact" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_User" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="195" />
+              <mxPoint x="1055" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g_Founder" edge="1" parent="1" source="c_Founder" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_User" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1730" y="195" />
+              <mxPoint x="1055" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g_DeathCertificate" edge="1" parent="1" source="c_DeathCertificate" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_Document" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g_CourtOrder" edge="1" parent="1" source="c_CourtOrder" style="endArrow=block;endFill=0;endSize=14;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_Document" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="885" />
+              <mxPoint x="110" y="885" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a0" edge="1" parent="1" source="c_ActionRecord" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="c_User" value="is performed by">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a0_s" connectable="0" parent="a0" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a0_t" connectable="0" parent="a0" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="c_Notification" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="c_User" value="is sent to">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1_s" connectable="0" parent="a1" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a1_t" connectable="0" parent="a1" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="c_ActionRecord" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.2222;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.2222;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Case" value="is about">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_s" connectable="0" parent="a2" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2_t" connectable="0" parent="a2" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="c_CaseOfficer" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.6667;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Case" value="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3_s" connectable="0" parent="a3" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a3_t" connectable="0" parent="a3" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="c_Verifier" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.2778;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.9167;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Case" value="opens">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_s" connectable="0" parent="a4" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4_t" connectable="0" parent="a4" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="c_Verifier" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.7778;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.1667;entryY=0.0000;entryDx=0;entryDy=0;" target="c_LegacyPlan" value="verifies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_s" connectable="0" parent="a5" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="2..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a5_t" connectable="0" parent="a5" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="c_PlanOwner" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.6667;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.6667;entryY=0.0000;entryDx=0;entryDy=0;" target="c_LegacyPlan" value="owns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6_s" connectable="0" parent="a6" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a6_t" connectable="0" parent="a6" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="c_PlanOwner" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.4912;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3077;entryDx=0;entryDy=0;" target="c_CheckIn" value="receives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7_s" connectable="0" parent="a7" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a7_t" connectable="0" parent="a7" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="c_LegacyPlan" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.0000;exitY=0.5600;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.4403;entryDx=0;entryDy=0;" target="c_Case" value="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8_s" connectable="0" parent="a8" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a8_t" connectable="0" parent="a8" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="c_LegacyPlan" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.1600;exitDx=0;exitDy=0;entryX=0.1667;entryY=0.0000;entryDx=0;entryDy=0;" target="c_TrustedContact" value="names">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9_s" connectable="0" parent="a9" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a9_t" connectable="0" parent="a9" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a9_link" edge="1" parent="1" source="c_Nomination" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="a9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1205" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a10" edge="1" parent="1" source="c_LegacyPlan" style="endArrow=none;startArrow=diamondThin;startFill=1;startSize=18;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Account" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10_s" connectable="0" parent="a10" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a10_t" connectable="0" parent="a10" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="c_Case" style="endArrow=none;startArrow=diamondThin;startFill=1;startSize=18;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Document" value="includes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_s" connectable="0" parent="a11" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a11_t" connectable="0" parent="a11" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a12" edge="1" parent="1" source="c_Case" style="endArrow=none;startArrow=diamondThin;startFill=1;startSize=18;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.8805;exitDx=0;exitDy=0;entryX=0.3056;entryY=0.0000;entryDx=0;entryDy=0;" target="c_ExecutionStep" value="is carried out in">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_s" connectable="0" parent="a12" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a12_t" connectable="0" parent="a12" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="c_ExecutionStep" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.3169;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4167;entryDx=0;entryDy=0;" target="c_Account" value="is for">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_s" connectable="0" parent="a13" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a13_t" connectable="0" parent="a13" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a14" edge="1" parent="1" source="c_Account" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=1.0000;exitY=0.2778;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5263;entryDx=0;entryDy=0;" target="c_TrustedContact" value="is handled by">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_s" connectable="0" parent="a14" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a14_t" connectable="0" parent="a14" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a15" edge="1" parent="1" source="c_Account" style="endArrow=none;startArrow=none;edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.2222;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.7222;entryY=0.0000;entryDx=0;entryDy=0;" target="c_Platform" value="is on">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_s" connectable="0" parent="a15" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a15_t" connectable="0" parent="a15" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a16" edge="1" parent="1" source="c_ExecutionStep" style="endArrow=none;startArrow=none;edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="c_TrustedContact" value="is approved by">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="515" y="1100" />
+              <mxPoint x="1460" y="1100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a16_s" connectable="0" parent="a16" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a16_t" connectable="0" parent="a16" style="edgeLabel;resizable=0;html=1;fontSize=12;labelBackgroundColor=#ffffff;fontFamily=Arial;fontColor=#000000;" value="0..2" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a16_link" edge="1" parent="1" source="c_Approval" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="a16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="988" y="1100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
